@@ -1,0 +1,22 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "plugin": "dev.helium.HeliumMixinPlugin",
+  "package": "dev.helium.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "NoiseHeightMixin"
+  ],
+  "client": [
+    "ParticleEngineMixin",
+    "ItemDirectionsMixin",
+    "CompletedTutorialMixin",
+    "FrameMetricsMixin",
+    "FrustumAccess",
+    "EntityFrustumMixin",
+    "IrisRayEconomyMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
