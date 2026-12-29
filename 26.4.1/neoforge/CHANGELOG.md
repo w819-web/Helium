@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.1
+- Updated the NeoForge target to 26.4.1.3-beta for Minecraft 26.4.1.
+- No feature settings or defaults changed in this compatibility update.
+
 ## 2.4.0
 - Added live section-dispatcher queue and free-buffer telemetry through the 26.4.x `RenderLevelStageEvent.AfterLevel` API.
 - Added adaptive backoff for Helium CPU sampling and performance report generation while chunk compilation is under pressure.
